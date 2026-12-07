@@ -62,11 +62,17 @@ hardDimensionSeed = 7263919428147256017
 
 ### 鞘翅与玩家传送指令
 
-- `/gamerule rabbitcoreAllowElytraFlight false` 禁止玩家开始鞘翅滑翔，空中的玩家会结束滑翔并正常下坠，可能受到摔落伤害。默认 `true`。
+- `/gamerule rabbitcoreAllowElytraFlight false` 禁止玩家开始鞘翅滑翔，空中的玩家会结束滑翔并正常下坠。禁飞期间，穿着可用鞘翅的玩家站在地面上时，可以对着空气右键使用烟花弹射，落地后才能再次弹射。弹射按普通规则计算摔落伤害。默认 `true`。
 - `/gamerule rabbitcoreRestrictTeleportCommands true` 拦截玩家（含 OP）执行 `home`、`spawn`、`playerspawn`、`warp`、`back`、`rtp`、`tpa`、`tpahere` 和 `tpaccept`。默认 `false`。支持 FTB Essentials 的 `/ftbessentials home` 形式和带命名空间的命令名。原版管理传送沿用原有权限，JourneyMap 航点传送由其自身权限控制。
 - 可在 RabbitCore 服务端配置的 `[teleportCommands]` 下通过 `additionalBlockedCommands = ["return", "travel town"]` 补充别名或子命令。填写命令路径，省略开头的斜杠和命令参数。
 
 在测试服用普通玩家和 OP 分别试飞、执行传送指令及点击家或传送点列表里的传送链接。切换规则后再次尝试，并用控制台和 OP 的原版 `/tp` 验证管理入口。重启后查询两条规则，确认设置随世界保存。
+
+三个隐藏进度首次解锁时会按原版 `announceAdvancements` 规则向全服公告。
+
+- **MAN!** · 禁飞期间穿着鞘翅用烟花弹射后摔伤或摔死。同一次弹射中尝试展开鞘翅也只算这一项。
+- **What Can I Say!** · 禁飞期间从高处跳下，尝试展开可用鞘翅被拦截，随后在同一次下落中摔伤或摔死。安全落地或传送后再摔伤不会解锁。
+- **偷用指令，神明在看** · 以玩家身份执行一个被 RabbitCore 拦截的传送指令，例如安装 FTB Essentials 后的 `/home`。
 
 ### 独立昼夜
 

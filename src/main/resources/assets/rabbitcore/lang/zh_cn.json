@@ -1,4 +1,7 @@
 {
+  "advancement.rabbitcore.firework_fall.description": "摔伤于禁飞期间的一次烟花弹射。",
+  "advancement.rabbitcore.blocked_glide_fall.description": "禁飞时尝试展开鞘翅，随后在没有使用烟花的情况下摔伤。",
+  "advancement.rabbitcore.blocked_teleport_command.description": "尝试使用被 RabbitCore 禁用的传送指令。",
   "gamerule.rabbitcoreAllowElytraFlight": "允许鞘翅飞行",
   "gamerule.rabbitcoreRestrictTeleportCommands": "限制玩家传送指令",
   "command.rabbitcore.teleport_disabled": "服务器当前已禁用玩家传送指令。"

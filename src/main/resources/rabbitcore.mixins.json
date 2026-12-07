@@ -5,6 +5,8 @@
   "mixins": [
     "ChunkStatusTasksMixin",
     "DerivedLevelDataMixin",
+    "FlightLandingMixin",
+    "FlightTeleportMixin",
     "LevelTimeInvoker",
     "MinecraftServerMixin",
     "PlayerListMixin",
