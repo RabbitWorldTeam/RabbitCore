@@ -3,6 +3,7 @@ package com.tr4nce.rabbitcore.event;
 import com.mojang.brigadier.tree.LiteralCommandNode;
 import com.tr4nce.rabbitcore.Config;
 import com.tr4nce.rabbitcore.Rabbitcore;
+import com.tr4nce.rabbitcore.world.RuleAdvancements;
 import com.tr4nce.rabbitcore.world.WorldRules;
 import net.minecraft.network.chat.Component;
 import net.neoforged.bus.api.EventPriority;
@@ -48,6 +49,7 @@ public final class TeleportCommandEvents {
                 source.sendFailure(Component.translatableWithFallback(
                         "command.rabbitcore.teleport_disabled", "Player teleport commands are disabled."));
                 event.setCanceled(true);
+                RuleAdvancements.award(source.getPlayer(), RuleAdvancements.BLOCKED_TELEPORT_COMMAND);
                 return;
             }
         }

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_pearl"
+    },
+    "title": {
+      "text": "偷用指令，神明在看"
+    },
+    "description": {
+      "translate": "advancement.rabbitcore.blocked_teleport_command.description",
+      "fallback": "Try to use a teleport command blocked by RabbitCore."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "triggered": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
